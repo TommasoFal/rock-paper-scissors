@@ -4,13 +4,13 @@ function getRandomInt() {
 let compChoise;
 function getComputerChoice () {
     if (getRandomInt() === 1) {
-        compChoise = 'Paper';
+        return compChoise = 'Paper';
     }
-    else if (getRandomInt() === 2){
-        compChoise = 'Rock';
+    else if (getRandomInt() === 2) {
+        return compChoise = 'Rock';
     }
     else {
-        compChoise = 'Scissors';
+        return compChoise = 'Scissors';
     }
 }
 
