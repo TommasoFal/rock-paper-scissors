@@ -51,5 +51,5 @@ function playRound(computerChoice, humanChoice) {
 const computerSelection = getComputerChoice();
 const humanSelection = getHumanChoice();
 playRound(computerSelection, humanSelection);
-console.log('computer`s choise:', computerSelection);
-console.log('your choise:', humanSelection);
+console.log('your choice:', humanSelection);
+console.log('computer`s choice:', computerSelection);
